@@ -1,47 +1,63 @@
-# Dharm Patel
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=180&section=header&text=Dharm%20Patel&fontSize=60&fontAlignY=38&animation=twinkling&fontColor=ffffff" width="100%"/>
+  
+  <br><br>
+  
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00C4CC&center=true&vCenter=true&width=500&lines=AI+Automation+Engineer;Full+Stack+Developer;AI%2FML+Engineer;Vibe+Coder;Product+Builder;AI+Journalist" alt="Typing SVG" />
+</div>
 
-I build full-stack apps, automate workflows with AI, and write about how these systems work. If you have a minute, there’s a small puzzle from one of my projects below.
+---
 
-## Inside CollabSpace
+<h3 align="center">🧠 The Architect Behind the Code</h3>
 
-CollabSpace gives a team one room to sketch on a whiteboard, edit code together, and ask an AI for help. Here’s the board with a diamond drawn inside a rectangle.
+<div align="center">
+  <p>I bridge the gap between <b>Artificial Intelligence</b> and <b>Scalable Products</b>. Whether I'm crafting an automated agent, architecting a robust full-stack system, or reporting on the cutting-edge of tech as an AI journalist, I build with <i>vibe</i>, precision, and purpose.</p>
+  
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="AI Tech Animation" style="border-radius:10px; margin: 20px 0;"/>
+</div>
 
-[![CollabSpace whiteboard showing a diamond inside a rectangle, with the room controls on the left and drawing tools on the right](https://github.com/user-attachments/assets/02422095-2119-4047-bcb4-b9768811e6b9)](https://taupe-elf-a3ee2f.netlify.app/)
+<ul>
+  <li>🤖 <b>AI/ML & Automation:</b> Building smart algorithms, AI workflows, and intelligent software agents.</li>
+  <li>💻 <b>Full Stack Developer:</b> Architecting end-to-end modern web applications.</li>
+  <li>🚀 <b>Product Builder:</b> Turning complex, visionary ideas into market-ready realities.</li>
+  <li>✍️ <b>AI Journalist:</b> Documenting, analyzing, and demystifying the AI revolution.</li>
+</ul>
 
-**You move the diamond. What does your browser send to the room?**
+---
 
-A picture of the board, the path your pointer took, or the change to the drawing?
+<h3 align="center">⚡ Arsenal & Technologies</h3>
+<p align="center"><i>Building the future with these powerful tools</i></p>
 
-<details>
-<summary><strong>Reveal what travels over the wire</strong></summary>
+<!-- Splitting the SVG icons into two lines ensures perfect mobile responsiveness -->
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,c" alt="Tech Stack Row 1" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=java,docker,figma,tf,pytorch,git,aws" alt="Tech Stack Row 2" />
+  </a>
+</div>
 
-The change to the drawing. The editor listens for document changes made by the local user and sends them with the room ID in a `whiteboard-draw` event. A second tab in the same room applies the change to its own copy of the board.
+---
 
-That leaves one more puzzle. Why doesn’t the second tab send the edit straight back? The sender listens for changes marked `user`, and the receiver marks incoming edits as remote. You can see both halves in the same component. [Follow the event in Whiteboard.jsx](https://github.com/Dharm2412/CollabSpace/blob/6cf7e30c4639d8a862ce3603521465056c5ef07f/src/components/Whiteboard.jsx#L155-L176)
+<h3 align="center">🔥 Coding Streak</h3>
 
-</details>
+<div align="center">
+  <!-- This was the only stats API that proved reliable, keeping it centered -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dharm2412&theme=radical&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
 
-[Open CollabSpace](https://taupe-elf-a3ee2f.netlify.app/) · [Browse the source](https://github.com/Dharm2412/CollabSpace)
+---
 
-## Elsewhere on my workbench
+<h3 align="center">Let's Innovate Together 🌌</h3>
+<p align="center">
+  <i>"I don't just write code; I engineer digital experiences."</i>
+</p>
 
-| Project | A way in |
-| --- | --- |
-| **Codiee** | I’m exploring what a self-hosted coding agent could look like. The public repo introduces the idea on a coming-soon page. [Read the project brief](https://github.com/Dharm2412/Codiee#readme) |
-| **Prime News** | A news reader that lets you switch between beats like science, business, and entertainment. [Open the reader](https://primenews11.netlify.app/) · [Browse the source](https://github.com/Dharm2412/Prime-News) |
-
-<details>
-<summary><strong>What I build with</strong></summary>
-
-- **Apps** · TypeScript, JavaScript, React, Next.js, Node.js
-- **Models and automation** · Python, PyTorch, TensorFlow
-- **Design and delivery** · Figma, Git, Docker, AWS
-- **Other languages I use** · C, Java
-
-</details>
-
-## Send me a good problem
-
-What’s one task you still copy and paste between two apps? Tell me what goes in and what you wish came out. [Send me the workflow](mailto:dharmpatel24123@gmail.com?subject=A%20workflow%20idea)
-
-I’m also interested in AI stories worth testing. If you’ve seen a demo that made you ask “does that actually work?”, [send me the demo and your question](mailto:dharmpatel24123@gmail.com?subject=An%20AI%20story%20tip).
+<div align="center">
+  <a href="https://linkedin.com/in/Dharm patel">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dharmpatel24123@gmail.com">
+    <img src="https://img.shields.io/badge/Drop_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</div>
